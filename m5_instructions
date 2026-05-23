@@ -1,0 +1,368 @@
+# Antigravity Task Prompt
+
+You are an AI coding assistant operating in a terminal/code-editing environment.
+
+Your task is to add a fully functional chatbot component to my existing portfolio website.
+
+The chatbot must visually integrate with the existing:
+- Cyber-glassmorphism UI
+- Neon aesthetic
+- Three.js background
+- Premium futuristic design language
+
+The chatbot should feel:
+- Sleek
+- Responsive
+- Minimal
+- Modern
+- Interactive
+- Elegant
+
+---
+
+# Primary Objective
+
+Create:
+1. A floating chatbot UI fixed to the bottom-right corner of the screen
+2. A new JavaScript file called `chatbot.js`
+3. Logic that instantly responds to user messages using regex-based keyword matching
+
+The chatbot should simulate a lightweight AI assistant experience entirely on the frontend.
+
+---
+
+# File Requirements
+
+## Modify Existing File
+- `index.html`
+
+## Create New File
+- `chatbot.js`
+
+Do NOT create unnecessary additional files.
+
+---
+
+# index.html Requirements
+
+## 1. Inject Chatbot HTML
+
+Add a floating chatbot component near the end of the `<body>`.
+
+The chatbot must include:
+
+### Chat Container
+A fixed-position floating panel.
+
+### Header
+Include:
+- Bot title
+- Small online indicator
+- Optional glow accent
+
+Example title:
+- `AI Assistant`
+- `Portfolio Bot`
+- `Anvi AI`
+
+---
+
+### Messages Area
+
+Scrollable container where messages appear dynamically.
+
+Requirements:
+- Vertical scrolling
+- Smooth auto-scroll
+- Proper spacing between messages
+
+---
+
+### Input Area
+
+Include:
+- Text input field
+- Send button
+
+The input should support:
+- Clicking send
+- Pressing Enter
+
+---
+
+# Chatbot Positioning Requirements
+
+The chatbot MUST:
+- Be fixed to the bottom-right corner
+- Float above the page content
+- Remain visible while scrolling
+
+Suggested positioning concepts:
+
+```css
+position: fixed;
+bottom: 20px;
+right: 20px;
+z-index: 1000;
+```
+
+---
+
+# Design Requirements
+
+The chatbot MUST match the existing cyber-glassmorphism aesthetic.
+
+Use:
+- Frosted glass styling
+- Blur effects
+- Semi-transparent panels
+- Neon violet accents
+- Rounded corners
+- Soft glowing shadows
+
+Suggested color palette:
+- Neon Violet: `#B026FF`
+- Electric Purple: `#9D4EDD`
+- Soft Lavender: `#C77DFF`
+- Glass White: `rgba(255,255,255,0.15)`
+- Border Glow: `rgba(255,255,255,0.2)`
+- Black Accent: `#111111`
+
+---
+
+# CSS Styling Requirements
+
+The chatbot styling must include:
+
+## Glassmorphism Effects
+
+Use:
+- `backdrop-filter: blur(...)`
+- Transparent layered backgrounds
+- Soft borders
+- Glowing shadows
+
+---
+
+## Animations
+
+Include:
+- Smooth hover effects
+- Button transitions
+- Subtle fade-in for messages
+- Smooth scrolling behavior
+
+Animations should feel:
+- Premium
+- Minimal
+- Modern
+
+---
+
+# Responsive Design Requirements
+
+The chatbot must work properly on:
+- Desktop
+- Tablet
+- Mobile
+
+On smaller screens:
+- Reduce width appropriately
+- Prevent overflow
+- Maintain usability
+
+Include responsive media queries if needed.
+
+---
+
+# chatbot.js Requirements
+
+Create a new file:
+
+```text
+chatbot.js
+```
+
+This file must contain ALL chatbot logic.
+
+---
+
+# Script Linking Requirements
+
+At the bottom of `index.html`, include:
+
+```html
+<script src="chatbot.js"></script>
+```
+
+Ensure:
+- It loads after the chatbot HTML
+- It does not interfere with existing scripts
+
+---
+
+# Functional Requirements
+
+The chatbot JavaScript must:
+
+## 1. Read User Input
+
+Capture text entered into the input field.
+
+Support:
+- Enter key submission
+- Send button click
+
+---
+
+## 2. Display User Messages
+
+When the user sends a message:
+- Instantly display it in the chat UI
+- Style user messages differently from bot messages
+
+Suggested alignment:
+- User messages → right side
+- Bot messages → left side
+
+---
+
+## 3. Generate Bot Responses
+
+Use regex-based keyword matching to generate predefined responses.
+
+The implementation MUST include pattern matching for:
+
+```text
+your background
+who you are
+introduction
+about you
+```
+
+If the user message contains ANY of those phrases (case-insensitive), respond EXACTLY with:
+
+```text
+Hi! I'm Anvi Belure, a curious learner and creative explorer passionate about web development, UI design, and building meaningful projects.
+```
+
+---
+
+# Regex Matching Requirements
+
+Use proper regex logic.
+
+Requirements:
+- Case-insensitive matching
+- Flexible phrase detection
+- Avoid exact-string-only matching
+
+Suggested concept:
+
+```javascript
+/about you|who you are|introduction|your background/i
+```
+
+---
+
+# Default Response Requirement
+
+If the user's message does not match any known keywords, respond with a fallback message.
+
+Example fallback:
+
+```text
+I'm still learning! Try asking about my background, projects, or skills.
+```
+
+---
+
+# Auto-Scroll Requirement
+
+The chatbot MUST automatically scroll to the bottom whenever:
+- A new user message appears
+- A bot response appears
+
+Use smooth scrolling behavior if possible.
+
+The latest message should always remain visible.
+
+---
+
+# Message Rendering Requirements
+
+Messages should:
+- Appear dynamically using JavaScript
+- Be appended to the messages container
+- Preserve formatting and spacing
+
+Include:
+- Different styling for user vs bot messages
+- Rounded message bubbles
+- Smooth appearance animations
+
+---
+
+# Performance Requirements
+
+The chatbot should:
+- Run entirely client-side
+- Be lightweight
+- Avoid unnecessary libraries
+- Avoid frameworks
+
+Do NOT use:
+- React
+- Vue
+- Angular
+- jQuery
+- Bootstrap
+- Tailwind
+
+Use pure:
+- HTML
+- CSS
+- Vanilla JavaScript
+
+---
+
+# Code Quality Requirements
+
+The generated code should:
+- Be clean
+- Be properly indented
+- Use readable variable names
+- Include concise comments
+- Separate UI logic cleanly
+
+Avoid:
+- Redundant functions
+- Unnecessary complexity
+- Inline event handlers
+
+---
+
+# Final Visual Goal
+
+The chatbot should resemble:
+- A futuristic AI assistant
+- A premium cyberpunk portfolio widget
+- A polished modern floating interface
+
+It should feel:
+- Smooth
+- Responsive
+- Intelligent
+- Integrated naturally into the website
+
+---
+
+# Output Rules
+
+Output ONLY:
+1. The modified `index.html`
+2. The complete `chatbot.js`
+
+Do NOT include explanations.
+Do NOT include commentary.
+Do NOT include markdown explanations outside the requested file formatting.
